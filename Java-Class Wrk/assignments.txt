@@ -1,0 +1,7 @@
+snake 
+camel cases
+about functions an methods
+type promotions of data types
+type casting 
+dead locks 
+if else if : biggest of 5 numbers
